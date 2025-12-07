@@ -1,0 +1,501 @@
+<div class="tv-licensing-page">
+  <header class="header">
+    <div class="header-content">
+      <div class="logo">
+        <img src="logo.png" alt="TV Licensing Logo" class="logo-image" />
+        <span class="logo-text">tv licensing</span>
+      </div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+          <line x1="3" y1="6" x2="21" y2="6" stroke="white" stroke-width="2"/>
+          <line x1="3" y1="12" x2="21" y2="12" stroke="white" stroke-width="2"/>
+          <line x1="3" y1="18" x2="21" y2="18" stroke="white" stroke-width="2"/>
+        </svg>
+      </button>
+      <nav class="nav-right" id="navRight">
+        <a href="#" class="nav-link">Easy read</a>
+        <a href="#" class="nav-link">Cymraeg</a>
+        <div class="search-container">
+          <input type="text" placeholder="Search" class="search-input" />
+          <button class="search-btn">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="white">
+              <circle cx="8" cy="8" r="6" stroke="white" stroke-width="2" fill="none"/>
+              <line x1="13" y1="13" x2="18" y2="18" stroke="white" stroke-width="2"/>
+            </svg>
+          </button>
+        </div>
+        <button class="info-btn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+            <circle cx="12" cy="12" r="10" stroke="white" stroke-width="2" fill="none"/>
+            <text x="12" y="17" text-anchor="middle" fill="white" font-size="14" font-weight="bold">i</text>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <div class="breadcrumb">
+    <a href="#">TV Licence</a> / <a href="#">Ways To Pay</a> / BACS
+  </div>
+
+  <main class="main-content">
+    <div class="content-wrapper">
+      <div class="main-section">
+        <section class="section">
+          <h1 class="section-title">BACS bank transfer</h1>
+          <p class="intro-text">If you have missed payment, you can make a BACS bank transfer for the full debt fee of £274.50. or a custom amount but debt wouldn't be cleared unless full amount is paid. It's a quick and secure way to pay.</p>
+        </section>
+
+        <section class="section">
+          <h2 class="section-heading">For Unpaid Debts</h2>
+          <div class="content-box">
+            <p class="bold-text">Give your bank the following details:</p>
+            <ul class="details-list">
+              <li><strong>Sort code:</strong> 26682884</li>
+              <li><strong>Account number:</strong> 09-01-30</li>
+              <li><strong>Account name/ Agent name:</strong>Aaron Susi</li>
+              <li><strong>Reference number:</strong> Your 6-digit Reference that was sent to you on text</li>
+            </ul>
+            <p class="warning-text">Please make sure you include all the above information and that the amount is correct. Once we have received the transfer a confirmation will be sent to you.</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2 class="section-heading">For multiple site business customers</h2>
+          <div class="content-box">
+            <p>If you're licensing more than one property and need a Company Group Licence, it might be easiest to call us on 0300 790 6165*. We can help you make sure you get the right number of licences for your premises. Once you're sure of the amount due, you can pay by BACS.</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2 class="section-heading">Is BACS the best way to pay?</h2>
+        </section>
+
+
+      <aside class="sidebar">
+        <h2 class="sidebar-title">Ways To Pay For A TV Licence</h2>
+        <nav class="sidebar-nav">
+          <a href="#" class="sidebar-link">Direct Debit</a>
+          <a href="#" class="sidebar-link">TV Licensing payment card</a>
+          <a href="#" class="sidebar-link active">BACS bank transfer</a>
+          <a href="#" class="sidebar-link">PayPoint</a>
+          <a href="#" class="sidebar-link">TV Licensing savings card</a>
+          <a href="#" class="sidebar-link">Cheque or postal order</a>
+        </nav>
+      </aside>
+    </div>
+  </main>
+</div>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #e8e8e8;
+}
+
+.tv-licensing-page {
+  min-height: 100vh;
+}
+
+.header {
+  background-color: #000033;
+  padding: 15px 20px;
+}
+
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-image {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.logo-text {
+  color: white;
+  font-size: 24px;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+.mobile-menu-btn {
+  display: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.search-input {
+  padding: 8px 40px 8px 16px;
+  border: 2px solid white;
+  border-radius: 20px;
+  background-color: transparent;
+  color: white;
+  font-size: 14px;
+  width: 180px;
+}
+
+.search-input::placeholder {
+  color: white;
+}
+
+.search-btn {
+  position: absolute;
+  right: 8px;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.info-btn {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.breadcrumb {
+  background-color: #f5f5f5;
+  padding: 12px 20px;
+  font-size: 13px;
+  max-width: 1400px;
+  margin: 0 auto;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.breadcrumb a {
+  color: #005ea5;
+  text-decoration: underline;
+}
+
+.main-content {
+  padding: 15px 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.content-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 20px;
+}
+
+.main-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.section {
+  background-color: white;
+  margin-bottom: 2px;
+}
+
+.section-title {
+  background-color: #c5dce8;
+  padding: 14px 16px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #000033;
+}
+
+.intro-text {
+  padding: 16px;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+}
+
+.section-heading {
+  background-color: #c5dce8;
+  padding: 14px 16px;
+  font-size: 17px;
+  font-weight: 600;
+  color: #000033;
+}
+
+.content-box {
+  padding: 16px;
+}
+
+.bold-text {
+  font-weight: 600;
+  margin-bottom: 12px;
+  color: #000033;
+  font-size: 15px;
+}
+
+.details-list {
+  list-style: none;
+  margin-left: 0;
+  margin-bottom: 16px;
+}
+
+.details-list li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+  color: #333;
+  font-size: 15px;
+}
+
+.details-list li strong {
+  display: block;
+  margin-bottom: 2px;
+}
+
+.warning-text {
+  font-weight: 600;
+  line-height: 1.6;
+  color: #333;
+  font-size: 15px;
+}
+
+.content-box p {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.expandable {
+  padding: 0;
+}
+
+.expandable-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #c5dce8;
+  padding: 14px 16px;
+}
+
+.expandable-header h3 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #000033;
+}
+
+.expand-btn {
+  background-color: #c8e68c;
+  border: 1px solid #999;
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+  flex-shrink: 0;
+}
+
+.sidebar {
+  background-color: white;
+  padding: 0;
+  height: fit-content;
+}
+
+.sidebar-title {
+  background-color: #c5dce8;
+  padding: 14px 16px;
+  font-size: 17px;
+  font-weight: 600;
+  color: #000033;
+  border-bottom: 2px solid white;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-link {
+  padding: 14px 16px;
+  color: #005ea5;
+  text-decoration: underline;
+  font-size: 15px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.sidebar-link:hover {
+  background-color: #f5f5f5;
+}
+
+.sidebar-link.active {
+  background-color: #005ea5;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 12px 15px;
+  }
+
+  .logo-image {
+    width: 28px;
+    height: 28px;
+  }
+
+  .logo-text {
+    font-size: 20px;
+  }
+
+  .mobile-menu-btn {
+    display: block;
+  }
+
+  .nav-right {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background-color: #000033;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 15px;
+    gap: 15px;
+    z-index: 1000;
+  }
+
+  .nav-right.active {
+    display: flex;
+  }
+
+  .nav-link {
+    padding: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  }
+
+  .search-container {
+    width: 100%;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+
+  .info-btn {
+    align-self: flex-start;
+  }
+
+  .breadcrumb {
+    font-size: 12px;
+    padding: 10px 15px;
+  }
+
+  .main-content {
+    padding: 10px 15px;
+  }
+
+  .content-wrapper {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .section-title {
+    font-size: 20px;
+    padding: 12px 15px;
+  }
+
+  .section-heading {
+    font-size: 16px;
+    padding: 12px 15px;
+  }
+
+  .intro-text,
+  .content-box {
+    padding: 15px;
+  }
+
+  .bold-text,
+  .warning-text,
+  .content-box p,
+  .details-list li {
+    font-size: 14px;
+  }
+
+  .expandable-header h3 {
+    font-size: 16px;
+  }
+
+  .sidebar {
+    order: -1;
+  }
+
+  .sidebar-title {
+    font-size: 16px;
+    padding: 12px 15px;
+  }
+
+  .sidebar-link {
+    font-size: 14px;
+    padding: 12px 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo-text {
+    font-size: 18px;
+  }
+
+  .section-title {
+    font-size: 18px;
+  }
+
+  .section-heading {
+    font-size: 15px;
+  }
+
+  .expandable-header h3 {
+    font-size: 15px;
+  }
+}
+</style>
+
+<script>
+document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+  document.getElementById('navRight').classList.toggle('active');
+});
+</script>
